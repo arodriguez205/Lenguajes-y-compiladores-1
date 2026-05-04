@@ -27,6 +27,8 @@
       <div class="crossnote markdown-preview  ">
       
 <h1 id="estructura-trabajo">Estructura trabajo </h1>
+<h2 id="defensa">DEFENSA </h2>
+<p><a href="https://www.youtube.com/watch?v=a1uoncWeBk8">https://www.youtube.com/watch?v=a1uoncWeBk8</a></p>
 <h3 id="problema-1">Problema 1 </h3>
 <p>Contiene el código fuente de un analizador léxico que clasifica componentes de expresiones aritméticas.</p>
 <ul>
@@ -107,15 +109,12 @@
 <pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token keyword keyword-if">if</span> turno <span class="token keyword keyword-not">not</span> <span class="token keyword keyword-in">in</span> <span class="token punctuation">[</span><span class="token string">'w'</span><span class="token punctuation">,</span> <span class="token string">'b'</span><span class="token punctuation">]</span><span class="token punctuation">:</span>
         <span class="token keyword keyword-return">return</span> <span class="token boolean">False</span><span class="token punctuation">,</span> <span class="token string">"Turno inválido (debe ser 'w' o 'b')"</span>
 
-    <span class="token comment"># 3. Validar Enroque</span>
     <span class="token keyword keyword-if">if</span> <span class="token keyword keyword-not">not</span> re<span class="token punctuation">.</span>fullmatch<span class="token punctuation">(</span><span class="token string">r'K?Q?k?q?|-'</span><span class="token punctuation">,</span> enroque<span class="token punctuation">)</span><span class="token punctuation">:</span>
         <span class="token keyword keyword-return">return</span> <span class="token boolean">False</span><span class="token punctuation">,</span> <span class="token string">"Formato de enroque inválido"</span>
 
-    <span class="token comment"># 4. Validar Peón al paso</span>
     <span class="token keyword keyword-if">if</span> <span class="token keyword keyword-not">not</span> re<span class="token punctuation">.</span>fullmatch<span class="token punctuation">(</span><span class="token string">r'[a-h][36]|-'</span><span class="token punctuation">,</span> al_paso<span class="token punctuation">)</span><span class="token punctuation">:</span>
         <span class="token keyword keyword-return">return</span> <span class="token boolean">False</span><span class="token punctuation">,</span> <span class="token string">"Casilla de peón al paso inválida"</span>
 
-    <span class="token comment"># 5 y 6. Validar Números (Reloj y Jugada)</span>
     <span class="token keyword keyword-if">if</span> <span class="token keyword keyword-not">not</span> <span class="token punctuation">(</span>reloj<span class="token punctuation">.</span>isdigit<span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword keyword-and">and</span> jugada<span class="token punctuation">.</span>isdigit<span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">:</span>
         <span class="token keyword keyword-return">return</span> <span class="token boolean">False</span><span class="token punctuation">,</span> <span class="token string">"Los campos de movimiento deben ser enteros"</span>
 

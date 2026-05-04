@@ -1,5 +1,9 @@
 # Estructura trabajo
 
+## DEFENSA
+
+https://www.youtube.com/watch?v=a1uoncWeBk8
+
 ### Problema 1
 Contiene el código fuente de un analizador léxico que clasifica componentes de expresiones aritméticas.
 
@@ -99,15 +103,12 @@ Aqui es donde ocurre la magia con el regEx, donde se define cuales son las letra
 if turno not in ['w', 'b']:
         return False, "Turno inválido (debe ser 'w' o 'b')"
 
-    # 3. Validar Enroque
     if not re.fullmatch(r'K?Q?k?q?|-', enroque):
         return False, "Formato de enroque inválido"
 
-    # 4. Validar Peón al paso
     if not re.fullmatch(r'[a-h][36]|-', al_paso):
         return False, "Casilla de peón al paso inválida"
 
-    # 5 y 6. Validar Números (Reloj y Jugada)
     if not (reloj.isdigit() and jugada.isdigit()):
         return False, "Los campos de movimiento deben ser enteros"
 
